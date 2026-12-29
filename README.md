@@ -1,16 +1,26 @@
-## Hi there 👋
+# 👑 مملكة الإبداع بلا حدود | Kingdom of Creators
 
-<!--
-**fsaif4004-netizen/fsaif4004-netizen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**قصص رعب خليجية 🇴🇲 • ألغاز يومية 🧩 • ألعاب من صنعنا 🎮**
 
-Here are some ideas to get you started:
+قناة يوتيوب عربية من مسقط — عُمان، نحوّل قصصنا إلى ألعاب يلعبها الجميع.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🎮 ألعابنا
+
+| اللعبة | الوصف |
+|---|---|
+| **مملكة الناجين** | بقاء وبناء قواعد أونلاين: ازرع نهارًا ودافع عن قاعدتك ليلًا، مع سيرفرات جماعية باسمك |
+| **ألغاز المملكة** | لعبة ألغاز عربية موحّدة: العب بدون نت أو أونلاين مع أصدقائك برمز غرفة |
+
+## 🔗 تابعنا
+
+- 📺 يوتيوب: https://www.youtube.com/@kingdom.of.creators
+- 📘 فيسبوك: https://facebook.com/fahadalmdmr
+- 📸 إنستغرام: https://instagram.com/world_with_fahad19
+- 💬 ديسكورد: https://discord.gg/3EzCUenw4
+- ☕ ادعمنا على Ko-fi: https://ko-fi.com/kingdomofcreators
+
+---
+
+### Kingdom of Creators — Gulf horror stories, daily riddles, and games we build ourselves. From Muscat, Oman 🇴🇲
